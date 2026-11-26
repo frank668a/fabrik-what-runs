@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>WhatRuns</AssemblyName>
+    <RootNamespace>WhatRuns</RootNamespace>
+    <Product>Fabrik's What Runs</Product>
+    <AssemblyTitle>Fabrik's What Runs</AssemblyTitle>
+    <Description>Find the Windows processes that are using your files.</Description>
+    <Version>1.0.0</Version>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <RepositoryUrl>https://github.com/frank668a/fabrik-what-runs</RepositoryUrl>
+  </PropertyGroup>
+</Project>

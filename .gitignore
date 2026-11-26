@@ -1,0 +1,7 @@
+/bin/
+/obj/
+/artifacts/
+/.vs/
+/.dotnet/
+/.nuget/
+*.user
